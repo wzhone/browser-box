@@ -1,0 +1,9 @@
+.git
+.github
+.env
+.env.*
+profile
+data
+certs
+*.log
+README.md

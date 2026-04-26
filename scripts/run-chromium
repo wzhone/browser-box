@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+exec /usr/local/bin/wait-for-display chromium \
+  --user-data-dir=/home/browser/profile \
+  --no-first-run \
+  --no-default-browser-check \
+  --no-sandbox \
+  --disable-gpu \
+  --disable-features=Translate,MediaRouter \
+  --force-webrtc-ip-handling-policy=disable_non_proxied_udp \
+  "$START_URL"
